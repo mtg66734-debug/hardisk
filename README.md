@@ -1,0 +1,2 @@
+# hardisk
+tamamen bana kalmış
